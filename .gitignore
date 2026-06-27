@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.streamlit/secrets.toml
+data/uploads/*
+!data/uploads/.gitkeep
+*.egg-info/
+dist/
+build/
+.DS_Store

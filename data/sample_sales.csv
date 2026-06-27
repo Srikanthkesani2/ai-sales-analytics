@@ -1,0 +1,22 @@
+date,product,region,sales_amount,units_sold,discount_pct,customer_type
+2024-01-15,Widget Pro,North,$12500.00,250,10%,Enterprise
+2024-01-16,Gadget X,South,$8900.50,178,5%,SMB
+2024-01-17,Widget Pro,East,$15200.00,304,15%,Enterprise
+2024-01-18,Service Plan,West,$4500.00,90,0%,Consumer
+2024-01-19,Gadget X,North,$7800.00,156,8%,SMB
+2024-01-20,Widget Pro,South,$11200.00,224,12%,Enterprise
+2024-01-21,Accessory Kit,East,$3200.00,640,20%,Consumer
+2024-01-22,Gadget X,West,$9100.00,182,5%,SMB
+2024-01-23,Widget Pro,North,$13800.00,276,10%,Enterprise
+2024-01-24,Service Plan,South,$5100.00,102,0%,Consumer
+2024-01-25,Gadget X,East,$8200.00,164,7%,SMB
+2024-01-26,Widget Pro,West,$14500.00,290,15%,Enterprise
+2024-01-27,Accessory Kit,North,$2800.00,560,18%,Consumer
+2024-01-28,Gadget X,South,$9500.00,190,6%,SMB
+2024-01-29,Widget Pro,East,$12800.00,256,10%,Enterprise
+2024-01-30,Service Plan,West,$4800.00,96,0%,Consumer
+2024-02-01,Gadget X,North,$8700.00,174,5%,SMB
+2024-02-02,Widget Pro,South,$13200.00,264,12%,Enterprise
+2024-02-03,Accessory Kit,East,$3500.00,700,22%,Consumer
+2024-02-04,Gadget X,West,$9900.00,198,8%,SMB
+2024-02-05,Widget Pro,North,$14100.00,282,10%,Enterprise

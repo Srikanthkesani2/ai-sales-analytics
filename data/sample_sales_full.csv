@@ -1,0 +1,251 @@
+order_id,date,region,state,city,customer,gender,age,age_group,category,sub_category,product,payment_method,customer_type,quantity,revenue,cost,profit
+ORD-10000,2023-04-15,North,NY,Buffalo,Customer_4,Male,35,26-35,Furniture,Desks,Executive Desk,Cash,Consumer,18,4734.0,3063.1,1670.9
+ORD-10001,2024-08-26,North,MI,Detroit,Customer_21,Other,49,36-45,Accessories,Cables,HDMI Cable,PayPal,Enterprise,9,18297.9,10091.2,8206.7
+ORD-10002,2024-01-03,South,FL,Miami,Customer_59,Other,29,46-55,Electronics,Phones,SmartPhone X,Credit Card,Consumer,12,18349.56,13498.66,4850.9
+ORD-10003,2023-02-16,East,PA,Pittsburgh,Customer_30,Male,46,36-45,Furniture,Shelving,Wall Unit,Bank Transfer,Consumer,8,15552.16,12077.82,3474.34
+ORD-10004,2024-12-19,East,MA,Cambridge,Customer_32,Male,51,46-55,Software,Licenses,Team Plan,PayPal,Consumer,3,4627.11,2727.04,1900.07
+ORD-10005,2023-11-20,South,GA,Savannah,Customer_73,Other,42,26-35,Electronics,Laptops,ProBook 15,Bank Transfer,SMB,13,9177.61,5493.04,3684.57
+ORD-10006,2024-08-21,West,CA,San Francisco,Customer_29,Male,54,46-55,Furniture,Desks,Standing Desk,Credit Card,Enterprise,14,31495.38,20215.69,11279.69
+ORD-10007,2024-01-30,North,NY,New York,Customer_33,Other,22,18-25,Accessories,Adapters,Power Adapter,Cash,SMB,13,19629.09,12909.1,6719.99
+ORD-10008,2023-01-04,East,MA,Cambridge,Customer_65,Male,62,36-45,Accessories,Cables,HDMI Cable,Cash,Consumer,9,21880.17,15868.62,6011.55
+ORD-10009,2024-09-05,South,TX,Dallas,Customer_47,Female,37,18-25,Furniture,Shelving,Wall Unit,Debit Card,Consumer,11,13717.88,7897.79,5820.09
+ORD-10010,2023-05-12,North,NY,Buffalo,Customer_68,Other,49,26-35,Electronics,Tablets,Tab Pro,Cash,Consumer,16,37916.48,22294.1,15622.38
+ORD-10011,2024-03-24,South,GA,Savannah,Customer_9,Female,23,55+,Accessories,Adapters,Multi-Port,Cash,Enterprise,17,19654.38,11930.57,7723.81
+ORD-10012,2023-02-02,South,TX,Houston,Customer_63,Male,56,26-35,Electronics,Laptops,ProBook 15,Cash,Consumer,11,2459.6,1487.42,972.18
+ORD-10013,2023-04-10,West,CA,San Francisco,Customer_7,Other,63,18-25,Accessories,Cables,USB-C Hub,Credit Card,SMB,14,12852.42,8284.07,4568.35
+ORD-10014,2023-05-24,East,MA,Boston,Customer_10,Female,57,18-25,Furniture,Desks,Standing Desk,Credit Card,Consumer,14,6993.7,4590.7,2403.0
+ORD-10015,2024-05-07,North,NY,New York,Customer_22,Female,22,46-55,Furniture,Chairs,Task Chair,PayPal,SMB,7,15178.73,11498.83,3679.9
+ORD-10016,2023-08-11,East,NJ,Jersey City,Customer_41,Male,25,55+,Furniture,Desks,Standing Desk,Bank Transfer,Consumer,2,2937.98,1982.27,955.71
+ORD-10017,2024-11-22,South,TX,Houston,Customer_73,Male,59,55+,Furniture,Desks,Executive Desk,Credit Card,Consumer,8,8314.0,6373.24,1940.76
+ORD-10018,2023-09-02,North,IL,Springfield,Customer_39,Female,42,18-25,Software,Licenses,Team Plan,Credit Card,SMB,9,9177.12,6465.18,2711.94
+ORD-10019,2023-03-12,North,NY,New York,Customer_70,Other,41,55+,Software,Licenses,Team Plan,Cash,Enterprise,8,7642.72,4480.79,3161.93
+ORD-10020,2023-04-20,East,PA,Philadelphia,Customer_27,Other,43,26-35,Furniture,Chairs,Ergo Chair,PayPal,Consumer,18,7755.3,4767.99,2987.31
+ORD-10021,2023-10-11,West,WA,Seattle,Customer_34,Male,50,55+,Electronics,Tablets,Tab Mini,Bank Transfer,Consumer,2,117.38,85.38,32.0
+ORD-10022,2024-01-14,North,NY,New York,Customer_6,Female,45,18-25,Furniture,Shelving,Wall Unit,PayPal,Enterprise,19,26670.11,17304.93,9365.18
+ORD-10023,2024-09-27,South,GA,Atlanta,Customer_21,Male,48,18-25,Software,Support,Standard Support,Debit Card,Consumer,5,11590.6,7005.93,4584.67
+ORD-10024,2024-01-27,East,NJ,Newark,Customer_59,Female,41,26-35,Software,Licenses,Enterprise Suite,Debit Card,Enterprise,2,4307.1,2589.26,1717.84
+ORD-10025,2023-12-26,South,FL,Tampa,Customer_69,Female,23,18-25,Software,Licenses,Team Plan,PayPal,Enterprise,17,17496.57,13571.47,3925.1
+ORD-10026,2024-03-22,East,MA,Boston,Customer_74,Male,38,18-25,Accessories,Cases,Soft Sleeve,Bank Transfer,Enterprise,20,49227.6,28384.56,20843.04
+ORD-10027,2024-09-30,South,FL,Tampa,Customer_39,Other,41,46-55,Electronics,Tablets,Tab Mini,PayPal,SMB,11,18428.3,10663.79,7764.51
+ORD-10028,2024-11-24,East,PA,Philadelphia,Customer_71,Male,41,36-45,Furniture,Chairs,Task Chair,Debit Card,SMB,6,9348.06,5788.49,3559.57
+ORD-10029,2024-06-07,East,NJ,Jersey City,Customer_22,Other,27,36-45,Accessories,Adapters,Power Adapter,Cash,Consumer,16,31914.4,24598.39,7316.01
+ORD-10030,2023-05-31,East,MA,Boston,Customer_79,Male,51,46-55,Software,Licenses,Enterprise Suite,Cash,Enterprise,1,163.22,126.71,36.51
+ORD-10031,2023-04-20,West,WA,Tacoma,Customer_67,Female,25,55+,Furniture,Desks,Executive Desk,Debit Card,Enterprise,14,8206.24,6031.14,2175.1
+ORD-10032,2024-07-15,West,CA,San Francisco,Customer_61,Female,38,26-35,Software,Subscriptions,Cloud Basic,PayPal,Consumer,15,33722.4,24315.22,9407.18
+ORD-10033,2024-12-31,West,CO,Denver,Customer_70,Male,30,26-35,Software,Subscriptions,Cloud Pro,Debit Card,SMB,10,6245.1,3917.21,2327.89
+ORD-10034,2023-12-05,South,GA,Atlanta,Customer_54,Female,59,18-25,Electronics,Phones,SmartPhone SE,Cash,SMB,18,21447.18,12103.1,9344.08
+ORD-10035,2024-07-05,West,CA,San Francisco,Customer_63,Male,39,46-55,Software,Subscriptions,Cloud Basic,Bank Transfer,Enterprise,18,36174.24,27365.69,8808.55
+ORD-10036,2024-09-29,West,WA,Tacoma,Customer_73,Other,23,18-25,Furniture,Chairs,Ergo Chair,Bank Transfer,Enterprise,18,2089.26,1338.43,750.83
+ORD-10037,2023-08-05,West,CA,Los Angeles,Customer_49,Female,48,36-45,Software,Subscriptions,Cloud Basic,Credit Card,SMB,15,12761.55,9253.18,3508.37
+ORD-10038,2024-10-29,North,MI,Detroit,Customer_26,Male,61,26-35,Software,Licenses,Enterprise Suite,Debit Card,Enterprise,2,3795.74,2916.69,879.05
+ORD-10039,2024-01-13,West,CO,Denver,Customer_15,Male,41,18-25,Furniture,Chairs,Task Chair,Cash,Enterprise,6,9206.64,7104.39,2102.25
+ORD-10040,2023-03-19,East,PA,Pittsburgh,Customer_14,Other,41,55+,Accessories,Adapters,Power Adapter,Credit Card,Consumer,19,33098.19,22978.94,10119.25
+ORD-10041,2023-01-13,North,IL,Springfield,Customer_47,Other,51,26-35,Software,Licenses,Team Plan,Bank Transfer,Enterprise,14,28905.94,16599.93,12306.01
+ORD-10042,2023-11-27,East,PA,Pittsburgh,Customer_58,Male,51,55+,Accessories,Cases,Soft Sleeve,Cash,Consumer,8,16682.32,9507.8,7174.52
+ORD-10043,2024-05-14,West,WA,Seattle,Customer_36,Other,39,55+,Accessories,Cases,Hard Case,Credit Card,Consumer,7,6435.24,3921.77,2513.47
+ORD-10044,2024-12-08,South,TX,Houston,Customer_3,Male,40,26-35,Accessories,Cases,Hard Case,Bank Transfer,Consumer,16,26119.36,17314.23,8805.13
+ORD-10045,2024-03-11,South,FL,Tampa,Customer_35,Female,38,26-35,Accessories,Adapters,Multi-Port,Credit Card,Consumer,18,15487.92,11022.08,4465.84
+ORD-10046,2024-05-10,South,FL,Miami,Customer_68,Other,40,18-25,Furniture,Desks,Executive Desk,Debit Card,SMB,9,16427.07,12724.73,3702.34
+ORD-10047,2023-10-08,South,FL,Miami,Customer_17,Other,53,18-25,Software,Licenses,Enterprise Suite,Credit Card,Consumer,2,4874.04,3301.05,1572.99
+ORD-10048,2023-02-22,East,NJ,Jersey City,Customer_9,Female,53,18-25,Accessories,Cases,Hard Case,Cash,Consumer,9,21200.49,13989.73,7210.76
+ORD-10049,2023-05-02,North,NY,New York,Customer_80,Male,55,46-55,Software,Licenses,Enterprise Suite,Bank Transfer,SMB,18,34612.02,23863.36,10748.66
+ORD-10050,2024-09-16,East,PA,Pittsburgh,Customer_28,Female,64,18-25,Software,Support,Premium Support,Debit Card,Enterprise,4,9486.4,5670.89,3815.51
+ORD-10051,2024-04-06,South,GA,Atlanta,Customer_37,Other,40,46-55,Furniture,Desks,Standing Desk,Credit Card,Consumer,20,24025.8,13394.56,10631.24
+ORD-10052,2024-10-25,South,FL,Miami,Customer_10,Male,32,36-45,Accessories,Cables,USB-C Hub,Cash,Consumer,5,11378.05,8421.18,2956.87
+ORD-10053,2024-12-17,East,NJ,Newark,Customer_64,Female,27,55+,Accessories,Adapters,Multi-Port,Credit Card,SMB,13,30674.28,20401.73,10272.55
+ORD-10054,2024-11-21,East,PA,Pittsburgh,Customer_35,Other,24,26-35,Electronics,Laptops,ProBook 15,Bank Transfer,Consumer,19,28280.55,15689.24,12591.31
+ORD-10055,2023-04-04,West,WA,Seattle,Customer_14,Male,43,46-55,Accessories,Adapters,Multi-Port,Bank Transfer,SMB,16,14440.0,9048.98,5391.02
+ORD-10056,2023-09-16,West,CO,Denver,Customer_66,Male,64,55+,Accessories,Cables,HDMI Cable,Bank Transfer,SMB,11,3674.11,2673.6,1000.51
+ORD-10057,2023-02-22,North,NY,Buffalo,Customer_37,Female,53,18-25,Accessories,Adapters,Multi-Port,Credit Card,Consumer,7,4930.03,2860.07,2069.96
+ORD-10058,2024-07-19,South,GA,Atlanta,Customer_15,Female,29,26-35,Software,Support,Premium Support,Bank Transfer,Consumer,14,3897.04,3032.75,864.29
+ORD-10059,2023-09-07,East,PA,Pittsburgh,Customer_77,Other,30,18-25,Accessories,Cases,Soft Sleeve,PayPal,SMB,15,21009.0,13408.46,7600.54
+ORD-10060,2024-08-24,East,PA,Pittsburgh,Customer_20,Female,56,46-55,Electronics,Phones,SmartPhone SE,PayPal,SMB,19,47448.89,31440.45,16008.44
+ORD-10061,2024-08-08,West,WA,Tacoma,Customer_6,Female,52,46-55,Furniture,Shelving,Wall Unit,Bank Transfer,Consumer,13,8088.99,5891.82,2197.17
+ORD-10062,2023-04-13,South,FL,Miami,Customer_2,Other,31,46-55,Furniture,Shelving,Bookcase,Debit Card,Enterprise,15,4414.35,3352.26,1062.09
+ORD-10063,2023-12-03,West,WA,Tacoma,Customer_63,Other,24,55+,Accessories,Adapters,Power Adapter,Credit Card,Enterprise,18,17658.36,10998.19,6660.17
+ORD-10064,2024-03-30,East,MA,Boston,Customer_6,Female,25,36-45,Accessories,Cables,USB-C Hub,PayPal,SMB,6,10501.8,7958.13,2543.67
+ORD-10065,2023-06-24,West,CA,Los Angeles,Customer_80,Other,37,46-55,Accessories,Adapters,Power Adapter,Cash,Enterprise,6,1460.82,1096.04,364.78
+ORD-10066,2024-04-21,South,FL,Tampa,Customer_57,Female,59,36-45,Accessories,Cases,Hard Case,Bank Transfer,Consumer,10,17101.5,10027.2,7074.3
+ORD-10067,2023-04-20,East,NJ,Jersey City,Customer_38,Other,40,18-25,Furniture,Chairs,Task Chair,Bank Transfer,SMB,8,7874.72,4981.24,2893.48
+ORD-10068,2024-09-13,North,MI,Detroit,Customer_33,Other,64,26-35,Accessories,Cases,Hard Case,Credit Card,Consumer,12,7038.72,4179.1,2859.62
+ORD-10069,2023-05-15,North,IL,Springfield,Customer_54,Male,34,26-35,Electronics,Tablets,Tab Mini,Cash,SMB,3,6835.77,4273.35,2562.42
+ORD-10070,2023-04-28,East,MA,Cambridge,Customer_29,Other,65,46-55,Accessories,Cases,Soft Sleeve,Cash,SMB,15,36136.35,21044.87,15091.48
+ORD-10071,2024-04-10,North,IL,Chicago,Customer_75,Female,62,36-45,Software,Support,Premium Support,Credit Card,Consumer,12,20381.16,14361.35,6019.81
+ORD-10072,2024-10-25,South,FL,Miami,Customer_39,Other,48,18-25,Software,Support,Premium Support,Debit Card,Enterprise,3,4820.22,3165.83,1654.39
+ORD-10073,2024-07-04,North,IL,Springfield,Customer_70,Female,59,26-35,Electronics,Laptops,ProBook 15,Bank Transfer,Consumer,5,5010.9,3183.59,1827.31
+ORD-10074,2023-08-11,North,IL,Springfield,Customer_47,Male,65,36-45,Software,Licenses,Team Plan,Cash,Consumer,15,17092.5,10329.1,6763.4
+ORD-10075,2024-04-10,East,MA,Cambridge,Customer_77,Male,25,36-45,Software,Licenses,Enterprise Suite,Debit Card,Enterprise,3,5021.34,3502.85,1518.49
+ORD-10076,2023-06-01,South,TX,Houston,Customer_19,Male,56,36-45,Furniture,Desks,Standing Desk,Debit Card,Enterprise,20,1139.0,851.33,287.67
+ORD-10077,2023-01-17,North,NY,New York,Customer_54,Other,29,18-25,Software,Licenses,Team Plan,Bank Transfer,SMB,6,4200.9,2432.97,1767.93
+ORD-10078,2024-09-21,East,PA,Philadelphia,Customer_67,Female,51,18-25,Accessories,Adapters,Power Adapter,Credit Card,SMB,2,3663.5,2780.64,882.86
+ORD-10079,2023-03-17,West,WA,Seattle,Customer_17,Female,61,55+,Accessories,Adapters,Multi-Port,Cash,Consumer,3,2517.51,1470.52,1046.99
+ORD-10080,2023-04-12,East,NJ,Jersey City,Customer_71,Other,35,46-55,Accessories,Adapters,Multi-Port,Bank Transfer,Enterprise,4,8557.36,5987.68,2569.68
+ORD-10081,2023-11-17,West,WA,Tacoma,Customer_20,Other,52,18-25,Accessories,Cases,Hard Case,Credit Card,Enterprise,14,11419.52,6950.2,4469.32
+ORD-10082,2024-08-23,North,IL,Chicago,Customer_53,Female,64,46-55,Software,Licenses,Enterprise Suite,Credit Card,SMB,18,25670.16,18074.44,7595.72
+ORD-10083,2023-08-18,East,NJ,Newark,Customer_15,Female,58,26-35,Furniture,Desks,Standing Desk,Bank Transfer,Consumer,4,3631.12,2461.69,1169.43
+ORD-10084,2024-12-20,North,MI,Grand Rapids,Customer_24,Male,58,46-55,Electronics,Laptops,UltraLite 13,Credit Card,Enterprise,10,23077.7,14555.92,8521.78
+ORD-10085,2023-12-16,North,NY,New York,Customer_73,Other,27,18-25,Accessories,Cases,Soft Sleeve,Debit Card,Enterprise,6,5739.78,4109.49,1630.29
+ORD-10086,2024-05-12,North,MI,Detroit,Customer_66,Male,44,46-55,Software,Subscriptions,Cloud Basic,Credit Card,SMB,20,22660.2,13886.81,8773.39
+ORD-10087,2024-09-05,West,CO,Boulder,Customer_28,Male,38,36-45,Electronics,Laptops,UltraLite 13,PayPal,Enterprise,2,137.66,85.26,52.4
+ORD-10088,2024-06-29,North,IL,Springfield,Customer_46,Male,47,18-25,Furniture,Desks,Standing Desk,Bank Transfer,Enterprise,8,10205.12,7568.85,2636.27
+ORD-10089,2024-12-27,West,CA,San Francisco,Customer_42,Male,61,46-55,Accessories,Adapters,Multi-Port,PayPal,Enterprise,14,10630.34,6836.98,3793.36
+ORD-10090,2024-06-20,West,CA,Los Angeles,Customer_44,Male,43,26-35,Accessories,Adapters,Multi-Port,Credit Card,Consumer,3,3058.89,1900.68,1158.21
+ORD-10091,2023-08-30,North,MI,Detroit,Customer_78,Male,63,18-25,Software,Subscriptions,Cloud Pro,Debit Card,Consumer,4,1635.16,973.53,661.63
+ORD-10092,2023-06-04,West,WA,Tacoma,Customer_39,Female,59,18-25,Software,Support,Standard Support,PayPal,Consumer,15,3259.5,2124.24,1135.26
+ORD-10093,2024-01-13,North,IL,Springfield,Customer_12,Other,60,55+,Accessories,Cables,USB-C Hub,Bank Transfer,SMB,10,2379.9,1782.02,597.88
+ORD-10094,2024-05-28,North,IL,Chicago,Customer_44,Other,27,55+,Software,Support,Standard Support,Debit Card,Enterprise,5,11982.1,7831.74,4150.36
+ORD-10095,2024-01-08,South,GA,Savannah,Customer_44,Other,60,18-25,Accessories,Adapters,Power Adapter,PayPal,Enterprise,12,27587.4,17631.27,9956.13
+ORD-10096,2023-12-08,East,MA,Cambridge,Customer_45,Female,63,46-55,Software,Subscriptions,Cloud Pro,Debit Card,Consumer,3,4433.13,2582.42,1850.71
+ORD-10097,2024-10-23,North,IL,Springfield,Customer_40,Male,35,36-45,Software,Licenses,Enterprise Suite,Bank Transfer,Enterprise,14,18141.2,10053.73,8087.47
+ORD-10098,2024-06-03,South,TX,Houston,Customer_5,Other,43,55+,Electronics,Phones,SmartPhone X,Debit Card,Consumer,18,37728.72,28419.04,9309.68
+ORD-10099,2024-03-24,West,CA,Los Angeles,Customer_31,Female,61,36-45,Furniture,Shelving,Wall Unit,Bank Transfer,Enterprise,2,2113.2,1491.0,622.2
+ORD-10100,2024-04-17,South,FL,Tampa,Customer_54,Male,34,55+,Furniture,Chairs,Task Chair,Debit Card,SMB,10,19564.0,13023.14,6540.86
+ORD-10101,2024-12-29,North,MI,Grand Rapids,Customer_21,Female,50,55+,Software,Support,Premium Support,Debit Card,SMB,17,36301.12,22345.68,13955.44
+ORD-10102,2023-02-24,North,NY,Buffalo,Customer_11,Female,36,18-25,Software,Licenses,Team Plan,PayPal,Enterprise,13,16638.96,10053.74,6585.22
+ORD-10103,2024-12-13,East,MA,Boston,Customer_79,Male,27,18-25,Electronics,Phones,SmartPhone SE,PayPal,Enterprise,5,9545.8,6280.14,3265.66
+ORD-10104,2023-11-05,South,GA,Savannah,Customer_80,Female,26,18-25,Electronics,Phones,SmartPhone X,Bank Transfer,Consumer,4,667.96,431.88,236.08
+ORD-10105,2023-01-02,North,MI,Detroit,Customer_24,Other,64,18-25,Furniture,Chairs,Task Chair,Cash,SMB,20,18288.0,12458.75,5829.25
+ORD-10106,2024-10-12,North,MI,Detroit,Customer_3,Female,26,36-45,Accessories,Cases,Hard Case,Debit Card,Consumer,13,31896.15,19403.69,12492.46
+ORD-10107,2024-07-13,North,MI,Grand Rapids,Customer_60,Other,52,26-35,Furniture,Desks,Standing Desk,Debit Card,Enterprise,11,22474.1,13265.8,9208.3
+ORD-10108,2023-02-12,West,CA,San Francisco,Customer_70,Female,38,18-25,Furniture,Desks,Executive Desk,Debit Card,SMB,11,25704.36,17184.35,8520.01
+ORD-10109,2024-03-23,East,MA,Cambridge,Customer_50,Female,33,46-55,Software,Licenses,Team Plan,Bank Transfer,SMB,13,24324.3,18383.49,5940.81
+ORD-10110,2024-07-12,East,MA,Cambridge,Customer_38,Female,50,55+,Electronics,Phones,SmartPhone X,Bank Transfer,Enterprise,10,8369.7,4757.47,3612.23
+ORD-10111,2024-09-21,West,WA,Tacoma,Customer_8,Male,64,46-55,Electronics,Tablets,Tab Mini,PayPal,Consumer,14,10117.24,7844.97,2272.27
+ORD-10112,2023-03-10,South,TX,Houston,Customer_50,Other,24,55+,Accessories,Cables,USB-C Hub,Debit Card,Consumer,8,15658.88,9931.73,5727.15
+ORD-10113,2024-06-26,West,WA,Tacoma,Customer_32,Male,23,26-35,Accessories,Cables,USB-C Hub,Bank Transfer,Consumer,12,12302.16,8604.12,3698.04
+ORD-10114,2023-08-08,West,CO,Denver,Customer_63,Male,29,26-35,Software,Subscriptions,Cloud Basic,Credit Card,SMB,20,14993.2,11406.68,3586.52
+ORD-10115,2024-11-14,South,GA,Savannah,Customer_38,Female,32,26-35,Electronics,Tablets,Tab Mini,PayPal,Consumer,12,21460.44,14517.97,6942.47
+ORD-10116,2023-01-27,South,TX,Houston,Customer_71,Male,61,18-25,Furniture,Desks,Standing Desk,Credit Card,SMB,12,16888.2,10721.47,6166.73
+ORD-10117,2023-05-09,West,CO,Boulder,Customer_67,Female,30,55+,Accessories,Cases,Hard Case,Cash,Enterprise,11,17861.03,11672.08,6188.95
+ORD-10118,2023-11-08,South,FL,Miami,Customer_29,Female,55,36-45,Electronics,Tablets,Tab Pro,Credit Card,SMB,6,2680.92,2050.88,630.04
+ORD-10119,2024-09-21,South,GA,Savannah,Customer_76,Other,31,26-35,Furniture,Shelving,Bookcase,Cash,Consumer,18,5020.2,3501.22,1518.98
+ORD-10120,2024-10-18,East,PA,Philadelphia,Customer_74,Female,61,18-25,Electronics,Laptops,ProBook 15,Bank Transfer,Consumer,19,13269.79,7941.78,5328.01
+ORD-10121,2023-11-01,East,PA,Pittsburgh,Customer_57,Female,52,46-55,Accessories,Cables,HDMI Cable,Debit Card,SMB,15,3431.7,1934.72,1496.98
+ORD-10122,2024-01-15,South,FL,Tampa,Customer_60,Male,39,46-55,Software,Subscriptions,Cloud Pro,Debit Card,Enterprise,17,24242.85,15112.91,9129.94
+ORD-10123,2023-09-12,North,NY,Buffalo,Customer_41,Male,32,46-55,Accessories,Adapters,Multi-Port,Cash,SMB,6,12258.12,9374.55,2883.57
+ORD-10124,2024-06-01,West,WA,Tacoma,Customer_46,Male,25,36-45,Electronics,Laptops,UltraLite 13,Bank Transfer,Consumer,15,36275.7,21746.67,14529.03
+ORD-10125,2023-09-28,West,WA,Seattle,Customer_52,Male,58,55+,Electronics,Phones,SmartPhone X,Debit Card,SMB,12,23057.4,14622.21,8435.19
+ORD-10126,2024-09-30,East,MA,Cambridge,Customer_51,Female,43,55+,Accessories,Adapters,Multi-Port,PayPal,Enterprise,20,6821.8,5281.91,1539.89
+ORD-10127,2023-05-21,South,GA,Savannah,Customer_20,Other,54,26-35,Electronics,Laptops,ProBook 15,PayPal,Consumer,11,22216.92,14873.04,7343.88
+ORD-10128,2024-06-03,East,MA,Cambridge,Customer_39,Female,23,36-45,Software,Support,Standard Support,PayPal,Consumer,17,23021.91,16414.86,6607.05
+ORD-10129,2023-09-29,North,IL,Springfield,Customer_75,Female,32,55+,Electronics,Tablets,Tab Mini,Cash,SMB,19,27838.8,19930.41,7908.39
+ORD-10130,2023-07-15,South,GA,Atlanta,Customer_53,Other,35,46-55,Electronics,Tablets,Tab Pro,Cash,Consumer,1,1130.54,730.69,399.85
+ORD-10131,2024-07-28,West,CO,Denver,Customer_49,Female,33,46-55,Furniture,Shelving,Wall Unit,Cash,SMB,11,27449.4,18117.3,9332.1
+ORD-10132,2023-10-13,East,PA,Pittsburgh,Customer_39,Female,35,46-55,Accessories,Cables,USB-C Hub,PayPal,SMB,18,14063.76,10780.46,3283.3
+ORD-10133,2024-02-09,East,PA,Pittsburgh,Customer_38,Male,40,18-25,Software,Licenses,Team Plan,PayPal,SMB,12,28665.48,21070.89,7594.59
+ORD-10134,2024-07-29,East,PA,Pittsburgh,Customer_76,Male,37,18-25,Furniture,Desks,Standing Desk,Cash,Enterprise,9,3476.88,2404.63,1072.25
+ORD-10135,2023-04-13,South,TX,Houston,Customer_21,Female,63,46-55,Accessories,Cases,Soft Sleeve,Bank Transfer,Consumer,5,313.45,212.07,101.38
+ORD-10136,2023-04-02,South,FL,Tampa,Customer_5,Male,48,26-35,Software,Support,Premium Support,Credit Card,SMB,19,11759.86,8465.9,3293.96
+ORD-10137,2024-08-04,West,CA,San Francisco,Customer_37,Female,63,55+,Electronics,Laptops,UltraLite 13,Cash,SMB,20,6257.8,4856.61,1401.19
+ORD-10138,2023-12-05,South,GA,Savannah,Customer_24,Male,43,36-45,Software,Licenses,Enterprise Suite,Cash,Consumer,6,11047.44,7723.33,3324.11
+ORD-10139,2023-03-30,South,TX,Dallas,Customer_18,Female,42,26-35,Accessories,Adapters,Multi-Port,Credit Card,SMB,13,21965.84,13014.75,8951.09
+ORD-10140,2024-08-19,West,CA,San Francisco,Customer_31,Male,64,18-25,Software,Subscriptions,Cloud Basic,Bank Transfer,SMB,19,1482.38,1038.18,444.2
+ORD-10141,2024-01-12,South,FL,Tampa,Customer_62,Male,51,55+,Electronics,Tablets,Tab Mini,PayPal,SMB,20,11821.6,9104.91,2716.69
+ORD-10142,2024-06-22,West,CO,Denver,Customer_73,Male,25,55+,Furniture,Shelving,Wall Unit,Cash,Enterprise,15,20160.3,12765.71,7394.59
+ORD-10143,2024-08-20,South,TX,Dallas,Customer_8,Female,30,55+,Accessories,Cables,USB-C Hub,Bank Transfer,SMB,16,4364.96,2913.11,1451.85
+ORD-10144,2024-02-10,North,MI,Grand Rapids,Customer_75,Male,24,46-55,Software,Support,Premium Support,PayPal,Consumer,9,18452.79,13314.33,5138.46
+ORD-10145,2023-10-21,North,MI,Detroit,Customer_54,Female,46,46-55,Electronics,Phones,SmartPhone X,Bank Transfer,SMB,14,6873.3,3994.41,2878.89
+ORD-10146,2024-07-04,North,MI,Detroit,Customer_29,Male,23,36-45,Software,Licenses,Enterprise Suite,Bank Transfer,Consumer,13,17493.58,12550.02,4943.56
+ORD-10147,2023-12-21,West,CO,Boulder,Customer_15,Male,64,46-55,Furniture,Desks,Standing Desk,Cash,Enterprise,5,3626.7,2776.62,850.08
+ORD-10148,2024-04-02,South,TX,Houston,Customer_32,Other,24,46-55,Electronics,Tablets,Tab Pro,Bank Transfer,Enterprise,20,33929.2,25467.56,8461.64
+ORD-10149,2024-08-14,South,TX,Houston,Customer_31,Female,31,55+,Software,Licenses,Team Plan,Debit Card,SMB,20,38854.4,28683.4,10171.0
+ORD-10150,2024-07-23,East,NJ,Newark,Customer_49,Other,42,46-55,Furniture,Shelving,Bookcase,Bank Transfer,Enterprise,16,2637.92,1659.82,978.1
+ORD-10151,2023-11-04,East,NJ,Newark,Customer_72,Female,48,55+,Accessories,Cables,USB-C Hub,Cash,Enterprise,5,10120.75,7695.72,2425.03
+ORD-10152,2024-04-05,West,CA,San Francisco,Customer_25,Male,39,46-55,Furniture,Chairs,Ergo Chair,Cash,Consumer,12,3318.48,2378.2,940.28
+ORD-10153,2023-12-07,North,NY,New York,Customer_25,Other,29,46-55,Furniture,Chairs,Ergo Chair,Debit Card,Consumer,10,23947.0,13255.31,10691.69
+ORD-10154,2024-04-22,South,FL,Miami,Customer_47,Other,53,46-55,Software,Subscriptions,Cloud Basic,Credit Card,Consumer,18,29508.66,18323.02,11185.64
+ORD-10155,2023-02-16,West,WA,Seattle,Customer_3,Female,57,55+,Software,Subscriptions,Cloud Basic,Cash,Consumer,19,41173.19,29664.79,11508.4
+ORD-10156,2024-01-24,West,WA,Seattle,Customer_44,Female,53,46-55,Furniture,Chairs,Ergo Chair,Bank Transfer,Enterprise,19,39743.06,26422.75,13320.31
+ORD-10157,2024-06-20,East,MA,Boston,Customer_7,Male,48,26-35,Accessories,Cables,USB-C Hub,Debit Card,Enterprise,2,4211.44,2388.29,1823.15
+ORD-10158,2024-09-24,South,TX,Houston,Customer_3,Male,56,55+,Accessories,Cases,Hard Case,Bank Transfer,Enterprise,20,45724.8,32082.14,13642.66
+ORD-10159,2023-07-03,North,MI,Grand Rapids,Customer_31,Male,61,55+,Software,Licenses,Team Plan,PayPal,SMB,4,9196.88,6167.51,3029.37
+ORD-10160,2024-08-01,East,NJ,Newark,Customer_11,Other,63,18-25,Software,Subscriptions,Cloud Basic,Credit Card,SMB,8,19808.56,11923.71,7884.85
+ORD-10161,2024-12-20,West,WA,Tacoma,Customer_43,Other,28,55+,Electronics,Tablets,Tab Pro,Credit Card,Enterprise,6,1515.48,1128.16,387.32
+ORD-10162,2024-12-01,South,GA,Savannah,Customer_5,Male,42,18-25,Software,Licenses,Enterprise Suite,Debit Card,Consumer,9,20279.79,13782.29,6497.5
+ORD-10163,2024-07-31,South,GA,Savannah,Customer_70,Female,46,26-35,Electronics,Phones,SmartPhone X,Credit Card,Consumer,8,11507.28,8577.2,2930.08
+ORD-10164,2023-12-15,East,MA,Boston,Customer_51,Female,23,36-45,Accessories,Cables,USB-C Hub,Bank Transfer,SMB,20,38681.2,29769.73,8911.47
+ORD-10165,2023-03-29,South,FL,Tampa,Customer_10,Male,39,26-35,Accessories,Cables,HDMI Cable,Bank Transfer,Consumer,20,15473.6,9387.58,6086.02
+ORD-10166,2023-04-04,South,GA,Savannah,Customer_35,Male,30,18-25,Software,Subscriptions,Cloud Pro,Debit Card,SMB,1,2360.25,1539.57,820.68
+ORD-10167,2023-12-29,West,CO,Boulder,Customer_42,Female,22,36-45,Electronics,Laptops,ProBook 15,Bank Transfer,SMB,18,5004.18,3440.62,1563.56
+ORD-10168,2023-06-23,North,MI,Detroit,Customer_19,Male,32,46-55,Furniture,Shelving,Bookcase,PayPal,SMB,5,3544.25,2168.14,1376.11
+ORD-10169,2024-10-02,East,NJ,Newark,Customer_14,Male,41,18-25,Software,Subscriptions,Cloud Pro,Bank Transfer,SMB,16,24077.28,14325.41,9751.87
+ORD-10170,2023-11-04,West,WA,Tacoma,Customer_62,Female,33,46-55,Software,Subscriptions,Cloud Pro,PayPal,SMB,11,16806.57,11931.27,4875.3
+ORD-10171,2024-02-07,West,CO,Denver,Customer_76,Other,33,55+,Software,Subscriptions,Cloud Basic,Credit Card,Consumer,12,3948.36,2683.64,1264.72
+ORD-10172,2024-02-23,West,CO,Denver,Customer_33,Other,31,46-55,Accessories,Cases,Hard Case,Bank Transfer,Enterprise,16,6255.84,3876.44,2379.4
+ORD-10173,2024-07-10,West,CO,Boulder,Customer_69,Other,62,18-25,Accessories,Adapters,Multi-Port,Credit Card,Enterprise,2,3974.54,2514.66,1459.88
+ORD-10174,2023-04-19,East,MA,Boston,Customer_67,Other,59,55+,Accessories,Cases,Soft Sleeve,Debit Card,SMB,1,291.59,175.26,116.33
+ORD-10175,2024-05-09,East,NJ,Jersey City,Customer_11,Male,31,36-45,Furniture,Chairs,Ergo Chair,PayPal,SMB,4,3095.24,2357.72,737.52
+ORD-10176,2024-03-24,West,CA,San Francisco,Customer_15,Male,43,18-25,Software,Subscriptions,Cloud Pro,Debit Card,Consumer,15,12469.95,7719.66,4750.29
+ORD-10177,2024-04-18,South,GA,Atlanta,Customer_24,Other,64,46-55,Furniture,Chairs,Task Chair,Bank Transfer,Enterprise,8,16036.0,11142.53,4893.47
+ORD-10178,2023-07-30,South,FL,Tampa,Customer_9,Other,28,55+,Accessories,Cables,USB-C Hub,Debit Card,SMB,9,17038.8,12540.69,4498.11
+ORD-10179,2024-06-24,East,MA,Cambridge,Customer_76,Male,44,36-45,Electronics,Phones,SmartPhone SE,Bank Transfer,Consumer,11,16638.38,11490.48,5147.9
+ORD-10180,2023-11-17,South,GA,Savannah,Customer_48,Other,31,55+,Electronics,Tablets,Tab Pro,Bank Transfer,SMB,4,2538.0,1464.17,1073.83
+ORD-10181,2024-10-12,South,GA,Savannah,Customer_23,Other,32,46-55,Accessories,Cables,HDMI Cable,PayPal,Enterprise,18,31480.38,21986.21,9494.17
+ORD-10182,2024-05-11,South,FL,Tampa,Customer_72,Other,63,46-55,Electronics,Phones,SmartPhone X,Bank Transfer,Consumer,5,2640.3,1685.32,954.98
+ORD-10183,2024-08-01,West,WA,Tacoma,Customer_5,Female,36,55+,Accessories,Cables,USB-C Hub,PayPal,Enterprise,1,1999.91,1201.39,798.52
+ORD-10184,2023-10-02,West,CO,Boulder,Customer_6,Other,50,55+,Electronics,Tablets,Tab Pro,Debit Card,SMB,18,37206.72,23603.13,13603.59
+ORD-10185,2023-09-27,North,MI,Detroit,Customer_16,Male,35,55+,Software,Licenses,Team Plan,PayPal,Consumer,12,25948.68,14790.91,11157.77
+ORD-10186,2024-08-06,West,CA,Los Angeles,Customer_22,Female,40,36-45,Furniture,Desks,Executive Desk,Cash,SMB,12,16249.08,11167.62,5081.46
+ORD-10187,2024-12-19,North,NY,Buffalo,Customer_32,Other,47,46-55,Electronics,Phones,SmartPhone X,Debit Card,Consumer,5,3308.55,2361.05,947.5
+ORD-10188,2024-10-10,East,PA,Pittsburgh,Customer_48,Female,53,36-45,Accessories,Cases,Hard Case,Cash,Enterprise,3,3110.94,2247.51,863.43
+ORD-10189,2023-08-12,North,MI,Grand Rapids,Customer_42,Female,43,55+,Software,Licenses,Team Plan,Cash,Enterprise,14,28992.32,19244.65,9747.67
+ORD-10190,2023-01-17,West,WA,Seattle,Customer_59,Male,49,26-35,Electronics,Laptops,UltraLite 13,Debit Card,Consumer,4,9308.44,5457.88,3850.56
+ORD-10191,2023-09-14,East,MA,Cambridge,Customer_22,Male,47,36-45,Electronics,Tablets,Tab Mini,Debit Card,SMB,3,2883.06,2185.0,698.06
+ORD-10192,2023-03-21,North,MI,Detroit,Customer_57,Male,22,36-45,Electronics,Laptops,UltraLite 13,Credit Card,SMB,5,7522.55,5036.14,2486.41
+ORD-10193,2023-04-15,South,FL,Miami,Customer_18,Female,30,26-35,Furniture,Chairs,Ergo Chair,Credit Card,Consumer,4,3270.84,2461.72,809.12
+ORD-10194,2024-10-05,North,MI,Detroit,Customer_57,Male,27,18-25,Accessories,Cases,Hard Case,Debit Card,Enterprise,5,11518.7,7967.46,3551.24
+ORD-10195,2023-10-11,West,WA,Tacoma,Customer_78,Female,23,36-45,Software,Licenses,Enterprise Suite,Debit Card,Consumer,3,1974.03,1358.59,615.44
+ORD-10196,2023-09-03,South,GA,Savannah,Customer_77,Male,55,18-25,Software,Support,Premium Support,PayPal,SMB,16,15926.72,9642.81,6283.91
+ORD-10197,2024-04-27,South,FL,Tampa,Customer_34,Male,24,18-25,Software,Support,Premium Support,Bank Transfer,Consumer,3,272.67,154.2,118.47
+ORD-10198,2023-03-26,East,PA,Pittsburgh,Customer_11,Female,27,55+,Accessories,Adapters,Multi-Port,Debit Card,Enterprise,18,24610.68,14400.11,10210.57
+ORD-10199,2023-09-02,East,NJ,Newark,Customer_15,Female,61,55+,Software,Support,Standard Support,Credit Card,SMB,2,1297.96,989.91,308.05
+ORD-10200,2023-06-17,South,TX,Houston,Customer_34,Male,45,26-35,Furniture,Shelving,Wall Unit,PayPal,Consumer,16,38158.24,25577.13,12581.11
+ORD-10201,2023-09-27,North,NY,Buffalo,Customer_66,Female,25,46-55,Accessories,Cases,Hard Case,Cash,Enterprise,19,30161.74,20030.83,10130.91
+ORD-10202,2023-08-22,East,MA,Cambridge,Customer_2,Male,24,46-55,Electronics,Tablets,Tab Pro,PayPal,SMB,17,956.93,715.3,241.63
+ORD-10203,2023-09-12,South,TX,Houston,Customer_10,Other,45,18-25,Accessories,Cables,HDMI Cable,Cash,Consumer,14,32113.76,20025.66,12088.1
+ORD-10204,2024-04-21,North,NY,New York,Customer_12,Other,51,18-25,Electronics,Phones,SmartPhone X,PayPal,Enterprise,10,19451.4,12088.28,7363.12
+ORD-10205,2024-08-28,East,PA,Pittsburgh,Customer_70,Male,31,18-25,Furniture,Chairs,Task Chair,Bank Transfer,Enterprise,16,39913.28,29074.98,10838.3
+ORD-10206,2024-11-04,South,GA,Savannah,Customer_14,Male,55,26-35,Electronics,Phones,SmartPhone X,Bank Transfer,SMB,13,27690.78,19861.47,7829.31
+ORD-10207,2024-06-16,North,NY,Buffalo,Customer_11,Other,28,55+,Electronics,Laptops,ProBook 15,Debit Card,Consumer,14,24738.98,15725.91,9013.07
+ORD-10208,2023-08-31,West,CA,Los Angeles,Customer_51,Other,42,36-45,Accessories,Adapters,Power Adapter,Bank Transfer,SMB,10,6894.3,4291.37,2602.93
+ORD-10209,2023-06-09,South,TX,Houston,Customer_53,Male,56,36-45,Furniture,Shelving,Wall Unit,Debit Card,SMB,4,1810.88,1190.1,620.78
+ORD-10210,2024-12-03,East,NJ,Jersey City,Customer_6,Male,42,26-35,Electronics,Laptops,ProBook 15,Credit Card,Consumer,10,20746.5,14735.86,6010.64
+ORD-10211,2023-09-24,South,FL,Tampa,Customer_58,Other,57,26-35,Electronics,Tablets,Tab Mini,Credit Card,SMB,6,756.9,486.69,270.21
+ORD-10212,2023-05-14,North,NY,New York,Customer_11,Other,59,36-45,Electronics,Laptops,ProBook 15,Credit Card,Enterprise,7,14476.0,9201.16,5274.84
+ORD-10213,2023-05-06,North,NY,Buffalo,Customer_74,Female,47,46-55,Furniture,Desks,Standing Desk,Credit Card,SMB,2,4717.18,2649.39,2067.79
+ORD-10214,2023-10-14,West,CA,San Francisco,Customer_80,Other,37,36-45,Furniture,Desks,Standing Desk,Bank Transfer,SMB,15,33215.85,18533.43,14682.42
+ORD-10215,2024-03-05,West,CA,Los Angeles,Customer_32,Other,56,18-25,Software,Subscriptions,Cloud Pro,Bank Transfer,Consumer,7,11371.5,8339.35,3032.15
+ORD-10216,2024-02-02,East,NJ,Jersey City,Customer_29,Male,39,18-25,Software,Support,Standard Support,Bank Transfer,Consumer,9,4414.95,2752.02,1662.93
+ORD-10217,2024-11-03,East,PA,Philadelphia,Customer_8,Male,58,46-55,Furniture,Desks,Executive Desk,PayPal,Enterprise,8,5623.92,4149.02,1474.9
+ORD-10218,2024-12-21,South,TX,Dallas,Customer_73,Male,53,55+,Software,Support,Premium Support,PayPal,Enterprise,12,28458.24,19341.06,9117.18
+ORD-10219,2023-01-21,West,CA,Los Angeles,Customer_79,Male,30,36-45,Electronics,Laptops,ProBook 15,Debit Card,SMB,17,20758.19,13000.83,7757.36
+ORD-10220,2023-03-16,North,NY,New York,Customer_76,Male,43,36-45,Furniture,Desks,Standing Desk,PayPal,Enterprise,12,21313.44,14968.26,6345.18
+ORD-10221,2023-06-28,South,GA,Savannah,Customer_46,Male,64,55+,Accessories,Adapters,Multi-Port,Debit Card,SMB,18,31485.96,24043.76,7442.2
+ORD-10222,2024-12-19,East,PA,Pittsburgh,Customer_73,Male,33,55+,Furniture,Desks,Executive Desk,PayPal,Consumer,19,19178.98,14934.39,4244.59
+ORD-10223,2023-03-21,South,GA,Atlanta,Customer_12,Other,64,36-45,Accessories,Cables,HDMI Cable,Bank Transfer,Enterprise,8,7197.44,4487.53,2709.91
+ORD-10224,2023-04-21,East,MA,Boston,Customer_54,Male,48,46-55,Electronics,Phones,SmartPhone SE,Bank Transfer,SMB,1,167.96,109.31,58.65
+ORD-10225,2023-03-17,West,CA,San Francisco,Customer_14,Male,43,26-35,Furniture,Desks,Standing Desk,Bank Transfer,Enterprise,2,1545.06,963.04,582.02
+ORD-10226,2024-12-22,North,MI,Detroit,Customer_78,Female,32,18-25,Software,Support,Standard Support,Credit Card,SMB,1,1106.74,775.09,331.65
+ORD-10227,2023-11-01,South,TX,Dallas,Customer_71,Female,31,18-25,Software,Support,Standard Support,PayPal,Enterprise,8,2279.92,1459.99,819.93
+ORD-10228,2023-01-27,West,CA,San Francisco,Customer_11,Female,29,36-45,Accessories,Cables,USB-C Hub,Bank Transfer,SMB,7,3279.78,2024.01,1255.77
+ORD-10229,2023-07-09,West,CO,Boulder,Customer_58,Male,38,46-55,Electronics,Tablets,Tab Mini,Bank Transfer,SMB,12,26633.52,16911.28,9722.24
+ORD-10230,2023-03-29,South,FL,Miami,Customer_76,Male,57,18-25,Furniture,Shelving,Wall Unit,Bank Transfer,Consumer,12,24360.48,15717.79,8642.69
+ORD-10231,2023-03-22,West,CO,Boulder,Customer_65,Other,55,55+,Furniture,Chairs,Task Chair,Cash,Enterprise,13,29403.4,21002.56,8400.84
+ORD-10232,2023-05-10,North,IL,Chicago,Customer_56,Male,62,26-35,Furniture,Desks,Executive Desk,Cash,SMB,2,2174.54,1690.28,484.26
+ORD-10233,2024-07-19,East,PA,Philadelphia,Customer_2,Other,61,55+,Electronics,Phones,SmartPhone SE,Cash,SMB,11,23636.03,15824.99,7811.04
+ORD-10234,2023-04-19,North,IL,Chicago,Customer_69,Female,48,36-45,Furniture,Shelving,Wall Unit,Bank Transfer,Consumer,19,37237.72,27210.4,10027.32
+ORD-10235,2024-02-17,West,CO,Boulder,Customer_52,Male,47,36-45,Electronics,Laptops,UltraLite 13,Debit Card,Enterprise,5,7823.5,5527.98,2295.52
+ORD-10236,2023-11-15,West,WA,Tacoma,Customer_13,Male,30,36-45,Electronics,Phones,SmartPhone SE,Bank Transfer,SMB,9,19034.73,14226.44,4808.29
+ORD-10237,2023-08-05,East,PA,Pittsburgh,Customer_48,Male,54,26-35,Electronics,Laptops,UltraLite 13,Credit Card,SMB,14,26114.34,18924.63,7189.71
+ORD-10238,2023-03-01,West,CA,Los Angeles,Customer_47,Other,34,36-45,Furniture,Desks,Executive Desk,PayPal,SMB,8,1048.16,588.68,459.48
+ORD-10239,2024-05-15,West,CO,Denver,Customer_61,Other,57,36-45,Electronics,Laptops,UltraLite 13,PayPal,Enterprise,20,22859.0,17622.45,5236.55
+ORD-10240,2023-02-20,East,PA,Philadelphia,Customer_28,Male,63,26-35,Software,Licenses,Team Plan,Debit Card,SMB,6,12851.16,9373.13,3478.03
+ORD-10241,2024-10-24,West,CO,Denver,Customer_33,Other,41,36-45,Electronics,Phones,SmartPhone X,Bank Transfer,SMB,6,9136.8,5043.03,4093.77
+ORD-10242,2024-11-24,East,NJ,Jersey City,Customer_14,Male,54,36-45,Furniture,Chairs,Task Chair,Cash,Consumer,17,35182.52,22564.14,12618.38
+ORD-10243,2023-10-11,East,NJ,Newark,Customer_39,Male,31,55+,Accessories,Cables,HDMI Cable,Debit Card,Enterprise,11,23767.15,14499.48,9267.67
+ORD-10244,2024-11-02,West,CO,Boulder,Customer_54,Female,46,18-25,Furniture,Shelving,Wall Unit,Cash,Consumer,16,39900.8,24326.24,15574.56
+ORD-10245,2024-06-03,South,FL,Miami,Customer_72,Male,40,18-25,Accessories,Adapters,Multi-Port,Bank Transfer,Enterprise,10,21212.8,15768.47,5444.33
+ORD-10246,2023-08-16,East,PA,Philadelphia,Customer_54,Female,45,36-45,Software,Support,Premium Support,Cash,SMB,12,7165.8,5377.43,1788.37
+ORD-10247,2024-04-28,West,CA,San Francisco,Customer_49,Other,41,46-55,Electronics,Tablets,Tab Pro,Credit Card,Enterprise,7,8933.19,6695.64,2237.55
+ORD-10248,2023-05-27,South,TX,Dallas,Customer_11,Female,43,26-35,Accessories,Adapters,Multi-Port,PayPal,Consumer,11,23791.57,14072.29,9719.28
+ORD-10249,2024-08-13,North,NY,Buffalo,Customer_12,Male,61,46-55,Software,Licenses,Enterprise Suite,Bank Transfer,SMB,6,7496.76,5439.81,2056.95
